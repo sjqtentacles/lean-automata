@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "lean-automata",
+ "options": {},
+ "name": "Automata.Defs",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

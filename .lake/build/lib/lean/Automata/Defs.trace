@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["304cb66c37d0d9ad.olean"],
+  "m": false,
+  "i": "4d9fdb8fe6f65483.ilean",
+  "c": "1b3c7c0215050970.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /Users/asarkisyan/Documents/lean-automata/Automata/Defs.lean -o /Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean/Automata/Defs.olean -i /Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean/Automata/Defs.ilean -c /Users/asarkisyan/Documents/lean-automata/.lake/build/ir/Automata/Defs.c --setup /Users/asarkisyan/Documents/lean-automata/.lake/build/ir/Automata/Defs.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Automata.Defs:deps",
+   [["deps",
+     [["«lean-automata»/Automata:extraDep",
+       [["@«lean-automata»:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["/Users/asarkisyan/Documents/lean-automata/Automata/Defs.lean",
+   "e21d83c48145f40f"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Automata.Defs", "68119b1473f01498"],
+  ["Package.id?: (some lean-automata)", "2bbe3710736ac969"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "104018c0955c5ad2"}

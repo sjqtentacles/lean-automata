@@ -1,0 +1,13 @@
+{"plugins": [],
+ "package": "lean-automata",
+ "options": {},
+ "name": "Automata",
+ "isModule": false,
+ "importArts":
+ {"Automata.Spec":
+  ["/Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean/Automata/Spec.olean"],
+  "Automata.Proofs":
+  ["/Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean/Automata/Proofs.olean"],
+  "Automata.Defs":
+  ["/Users/asarkisyan/Documents/lean-automata/.lake/build/lib/lean/Automata/Defs.olean"]},
+ "dynlibs": []}
